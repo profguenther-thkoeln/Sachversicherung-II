@@ -1,12 +1,12 @@
 # Sachversicherung II
 
-Lernplattform zur Prüfungsvorbereitung im Versicherungsrecht. Die 20 Einheiten basieren auf dem iBook „Sachversicherung II“ von Prof. Dr. Dirk-Carsten Günther. Die Fundstellen beziehen sich auf die PDF-Seiten.
+Lernplattform zur Prüfungsvorbereitung im Versicherungsrecht. Die 40 Einheiten basieren auf dem iBook „Sachversicherung II“ von Prof. Dr. Dirk-Carsten Günther. Die Fundstellen beziehen sich auf die PDF-Seiten.
 
 ## Betrieb
 
 Die Website ist statisch und benötigt keinen Build. Alle fünf Webdateien müssen im selben Verzeichnis liegen. Für eine lokale Vorschau im Projektordner `python3 -m http.server 8000` starten und im Browser http://localhost:8000 öffnen.
 
-Für GitHub Pages im Repository unter Settings → Pages die Veröffentlichung aus dem Hauptverzeichnis des Branches main auswählen. Eine eigene Domain ist separat einzurichten.
+Für GitHub Pages im Repository unter Settings → Pages die Veröffentlichung aus dem Hauptverzeichnis des Branches gh-pages auswählen. Eine eigene Domain ist separat einzurichten.
 
 ## Inhalte und Speicherung
 
