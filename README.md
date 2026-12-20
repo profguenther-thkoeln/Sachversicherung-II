@@ -2,7 +2,7 @@
 
 [Öffentliche Lernplattform](https://profguenther-thkoeln.github.io/Sachversicherung-II/)
 
-Zum iBook von Prof. Dr. Dirk-Carsten Günther. Alle zehn Fachkapitel und zwei Anhänge sind mit Kurztexten und Übungen erschlossen. Die 140 Einheiten sind didaktische Bearbeitungen, keine vollständige Wiedergabe des Buchs oder der Klausuren.
+Zum iBook von Prof. Dr. Dirk-Carsten Günther. Alle zehn Fachkapitel sind mit Kurztexten und Übungen erschlossen. Die 126 Einheiten sind didaktische Bearbeitungen, keine vollständige Wiedergabe des Buchs.
 
 ## Betrieb
 
@@ -10,7 +10,7 @@ Statische Website ohne Anmeldung oder Build. Für die lokale Vorschau im Projekt
 
 ## Gliederung
 
-Die ersten 40 Aufgaben stehen in data.js. chapters.js ergänzt die Kapiteltexte und 100 Aufgaben. Bestehende IDs und die Reihenfolge der Quelldaten für gespeicherte Fortschritte erhalten. Die Oberfläche verwendet index.html, main.js, style.css und koeln.svg. Direkte Kapitelverweise enden auf #kapitel-1 bis #kapitel-12.
+Die ersten 40 Aufgaben stehen in data.js. chapters.js ergänzt die Kapiteltexte und 86 Aufgaben. Bestehende IDs und die Reihenfolge der Quelldaten für gespeicherte Fortschritte erhalten. Die Oberfläche verwendet index.html, main.js, style.css und koeln.svg. Direkte Kapitelverweise enden auf #kapitel-1 bis #kapitel-10.
 
 ## Lokale Daten
 
